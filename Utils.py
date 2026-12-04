@@ -1,4 +1,4 @@
-list_global = ["a-rouge","b-rouge","c-rouge","d-rouge","e-rouge","f-rouge","g-rouge","h-bleu","i-bleu","j-bleu","k-bleu","l-bleu","m-bleu","o-bleu","p-bleu","m-vert"]
+list_global = ["a-rouge","b-rouge","c-rouge","d-rouge","e-rouge","f-rouge","g-rouge","h-bleu","i-bleu","j-bleu","k-bleu","l-bleu","m-bleu","n-vert","o-bleu","p-bleu","m-vert"]
 
 
 def Classement_lettre():
